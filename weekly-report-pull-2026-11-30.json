@@ -1,0 +1,95 @@
+{
+ "window": {
+  "week_start": "2026-11-23T00:00:00-05:00",
+  "week_end": "2026-11-30T00:00:00-05:00",
+  "upcoming_end": "2026-12-07T00:00:00-05:00"
+ },
+ "scope": "all (Team Space)",
+ "total_open_tasks": 12,
+ "buckets": {
+  "completed": [],
+  "in_progress": [],
+  "blocked": [
+   {
+    "id": "86ba9gw7d",
+    "name": "🧠 Work Smarter with ClickUp AI",
+    "container": "Team Space > Get Started with ClickUp",
+    "assignee": "Marcel",
+    "status": "to do",
+    "priority": "high",
+    "due_date": "2026-06-08",
+    "date_updated": "2026-06-03T19:25:02.337000-04:00",
+    "url": "https://app.clickup.com/t/86ba9gw7d",
+    "reason": "overdue_stale",
+    "days_overdue": 175
+   },
+   {
+    "id": "86ba9gw74",
+    "name": "🔗 Integrate Your Favorite Tools in ClickUp",
+    "container": "Team Space > Get Started with ClickUp",
+    "assignee": "Marcel",
+    "status": "to do",
+    "priority": "high",
+    "due_date": "2026-06-07",
+    "date_updated": "2026-06-03T19:25:01.645000-04:00",
+    "url": "https://app.clickup.com/t/86ba9gw74",
+    "reason": "overdue_stale",
+    "days_overdue": 176
+   },
+   {
+    "id": "86ba9gw73",
+    "name": "📥 Import Your Work into ClickUp",
+    "container": "Team Space > Get Started with ClickUp",
+    "assignee": "Marcel",
+    "status": "to do",
+    "priority": "high",
+    "due_date": "2026-06-06",
+    "date_updated": "2026-06-03T19:25:01.619000-04:00",
+    "url": "https://app.clickup.com/t/86ba9gw73",
+    "reason": "overdue_stale",
+    "days_overdue": 177
+   },
+   {
+    "id": "86ba9gw72",
+    "name": "🚀 Set up Your Tasks in Just 5 Minutes",
+    "container": "Team Space > Get Started with ClickUp",
+    "assignee": "Marcel",
+    "status": "to do",
+    "priority": "high",
+    "due_date": "2026-06-04",
+    "date_updated": "2026-06-03T19:25:01.613000-04:00",
+    "url": "https://app.clickup.com/t/86ba9gw72",
+    "reason": "overdue_stale",
+    "days_overdue": 179
+   },
+   {
+    "id": "86ba9gw71",
+    "name": "🤝 Bring Your Team Onboard in Minutes",
+    "container": "Team Space > Get Started with ClickUp",
+    "assignee": "Marcel",
+    "status": "to do",
+    "priority": "high",
+    "due_date": "2026-06-06",
+    "date_updated": "2026-06-03T19:25:01.606000-04:00",
+    "url": "https://app.clickup.com/t/86ba9gw71",
+    "reason": "overdue_stale",
+    "days_overdue": 177
+   },
+   {
+    "id": "86ba9gw70",
+    "name": "🎨 Design a Workflow That Works for You",
+    "container": "Team Space > Get Started with ClickUp",
+    "assignee": "Marcel",
+    "status": "to do",
+    "priority": "high",
+    "due_date": "2026-06-05",
+    "date_updated": "2026-06-03T19:25:01.605000-04:00",
+    "url": "https://app.clickup.com/t/86ba9gw70",
+    "reason": "overdue_stale",
+    "days_overdue": 178
+   }
+  ],
+  "upcoming": []
+ },
+ "audit": "in_progress requires date_updated within 14 days; 12 open tasks all last updated 2026-06-03/04, so none qualify. No status names match /block|hold|stuck/."
+}
